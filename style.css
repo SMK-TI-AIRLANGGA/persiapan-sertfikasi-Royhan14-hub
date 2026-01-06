@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: #f4f6f9;
+}
+
+header {
+    background: linear-gradient(to right, #7dabff, #78bcff);
+    color: #ffffff;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 25px;
+}
+
+header nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 20px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.btn-login {
+    padding: 6px 14px;
+    border: 2px solid #78bcff;
+    border-radius: 6px;
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.2s ease;
+}
+
+.btn-login:hover {
+    background-color: #ffffff;
+    color: #3a89ff;
+}
+
+.btn-login:active {
+    background-color: #ffffff;
+    color: #3a89ff;
+}
+
+.hero {
+    background: linear-gradient(to right, #7dabff, #78bcff);
+    color: #ffffff;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero h2 {
+    font-size:35px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 20px;
+}
+
+.layanan {
+    flex: 1;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.layanan h2 {
+    margin-bottom: 40px;
+    font-size: 30px;
+    color: #3b3b3b;
+}
+
+.fitur {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.box {
+    width: 350px;
+    padding: 50px;
+    background: linear-gradient(135deg, #7dabff, #78bcff);
+    color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.25);
+    text-align: left;
+}
+
+.box h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.box p {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+footer {
+    background: #3a89ff;
+    color: #ffffff;
+    text-align: center;
+    padding: 12px;
+    font-size: 20px;
+    margin-top: auto;
+}
+
